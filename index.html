@@ -483,6 +483,7 @@ footer{border-top:1px solid var(--line);padding-top:18px;font-size:.85rem;color:
     <div><h3>Do I need to do anything with my KDA now?</h3><p class="muted">Nothing changes for existing accounts until the upgrade is live on mainnet and wallets support it. After that, moving KDA to a q: account will be an ordinary transfer to the new account name.</p></div>
     <div><h3>Will quantum-safe transactions cost more?</h3><p class="muted">Yes, somewhat. An SLH-DSA signature is at least 7,856 bytes against 64 bytes for Ed25519, and Kadena charges gas for signature size and verification. The gas estimator above shows the up-front cost for each option.</p></div>
     <div><h3>When will quantum-safe accounts reach mainnet?</h3><p class="muted">There is no fixed date. Since release 3.1, Kadena network upgrades are switched on by miner vote, so it goes live once the code is released and miners activate it. The progress bar moves on its own as each milestone happens on GitHub or mainnet.</p></div>
+    <div><h3>Can I protect KDA before the upgrade reaches mainnet?</h3><p class="muted">At contract level, yes. <a href="https://quantumvault.kadena.ws/">Kadena Quantum Vault</a>, a separate Kadena Nexus project, keeps KDA in a locked Pact contract that only releases funds with a Winternitz one-time signature, a hash-based scheme, checked inside the contract. It runs on our devnet today, with a <a href="https://quantumvault.kadena.ws/technical/">technical note</a>; a mainnet pilot is next, pending review. It does not replace q: accounts, which protect the account itself at protocol level.</p></div>
   </div>
 </section>
 <section class="sources">
@@ -507,6 +508,7 @@ footer{border-top:1px solid var(--line);padding-top:18px;font-size:.85rem;color:
     <a href="https://marketplace.kadena.ws/">P2P Marketplace</a>
     <a href="https://buy.kadena.ws/">Kadeway</a>
     <a href="https://earn.kadena.ws/">Kadena Earn</a>
+    <a href="https://quantumvault.kadena.ws/">Kadena Quantum Vault</a>
     <a href="https://kadena.ws/whales/">Whale Watch</a>
     <a href="https://kadenadevs.kadena.ws/">Kadena Devs</a>
     <a href="https://kadena.ws/community-edition/">Kadena Community Edition</a>
